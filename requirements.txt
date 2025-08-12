@@ -1,0 +1,8 @@
+ selenium
+ requests
+ chardet
+ colorama
+ beautifulsoup4
+ lxml
+ pandas
+
